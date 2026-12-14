@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-labelledby="name">
+<title id="name">Powiadom mnie o starcie GTAD</title>
+<rect x="1" y="1" width="998" height="98" rx="11" fill="#10251b" stroke="#52db9a" stroke-width="2"/>
+<text x="40" y="62" fill="#b5f9d5" font-family="Inter,Arial,sans-serif" font-size="37" font-weight="750">Powiadom mnie o starcie GTAD</text>
+<path d="M949 50h22m-8-8 8 8-8 8" fill="none" stroke="#83f5ba" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

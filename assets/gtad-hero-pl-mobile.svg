@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="600" viewBox="0 0 650 600" role="img" aria-labelledby="name">
+<title id="name">GTAD. Framework Playwright dopasowany do Twojego repozytorium. Testy, którym możesz ufać.</title>
+<defs>
+ <pattern id="grid" width="56" height="48" patternUnits="userSpaceOnUse"><path d="M0 24 14 0h28l14 24-14 24H14Z" fill="none" stroke="#143b2c" stroke-width="1"/></pattern>
+ <linearGradient id="wash" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#08120e"/><stop offset="1" stop-color="#080808"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#186643" stop-opacity=".48"/><stop offset="1" stop-color="#186643" stop-opacity="0"/></radialGradient>
+ <clipPath id="body"><rect width="650" height="600" rx="14"/></clipPath>
+</defs>
+<style>
+ .row{fill:#183c2b;opacity:.16;animation:mark 5.2s ease-out infinite}
+ .row1{animation-delay:.64s}.row2{animation-delay:1.28s}
+ .tick{animation:confirm 5.2s ease-out infinite}.tick1{animation-delay:.64s}.tick2{animation-delay:1.28s}
+ .trace{offset-path:path('M59 508H591');animation:run 5.2s cubic-bezier(.36,.03,.24,.98) infinite;filter:drop-shadow(0 0 5px #43ffab)}
+ @keyframes mark{0%,76%,100%{opacity:.16}12%,55%{opacity:1}}
+ @keyframes confirm{0%,76%,100%{opacity:.82}12%,55%{opacity:1}}
+ @keyframes run{0%,7%{offset-distance:0%;opacity:0}11%{opacity:1}64%{offset-distance:100%;opacity:1}73%,100%{offset-distance:100%;opacity:0}}
+ @media(prefers-reduced-motion:reduce){.row,.tick,.trace{animation:none}.trace{display:none}}
+</style>
+<g clip-path="url(#body)">
+ <rect width="650" height="600" fill="url(#wash)"/>
+ <rect width="650" height="600" fill="url(#grid)" opacity=".72"/>
+ <ellipse cx="325.0" cy="416.0" rx="457.08000000000004" ry="221.4" fill="url(#halo)"/>
+ <rect x="32" y="28" width="59" height="59" rx="12" fill="#101b15" stroke="#2d483b"/>
+ <g transform="translate(41 36) scale(.165)"><path d="M23 76 L81 134 L23 192" fill="none" stroke="#10B981" stroke-width="30"/><path d="M101 196 H129 L187 138" fill="none" stroke="#10B981" stroke-width="30"/><path d="M201 58 Q201 96 233 96 Q201 96 201 134 Q201 96 169 96 Q201 96 201 58 Z" fill="#34D999"/></g>
+ <g font-family="JetBrains Mono,monospace">
+  <text x="107" y="53" fill="#34d999" font-size="16" font-weight="700" letter-spacing="2">AI TESTER LAB</text>
+  <text x="107" y="75" fill="#c2d6ca" font-size="12">GTAD / GET TEST AUTOMATION DONE</text>
+ </g>
+ <g class="headline" fill="#f3faf6" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="51" letter-spacing="-1.7">
+  <text x="32" y="132">Framework Playwright</text>
+  <text x="32" y="178">dopasowany do Twojego</text>
+  <text x="32" y="224">repozytorium.</text>
+  <text x="32" y="276" fill="#83f5ba" font-size="47">Testy, którym możesz ufać.</text>
+ </g>
+ <text x="33" y="306" fill="#83f5ba" font-family="JetBrains Mono,monospace" font-size="15" font-weight="700" letter-spacing=".8">53 SKILLE  /  13 AGENTÓW</text>
+ <g transform="translate(0 32)" font-family="JetBrains Mono,monospace" font-size="16">
+  <rect x="32" y="293" width="586" height="246" rx="11" fill="#101913" stroke="#486c57"/>
+  <path d="M32 336h586" stroke="#2c4a3a"/>
+  <circle cx="55" cy="315" r="3.6" fill="#34d999"/><circle cx="68" cy="315" r="3.6" fill="#49675a"/><circle cx="81" cy="315" r="3.6" fill="#49675a"/>
+  <text x="99" y="320" fill="#b9cbbf" font-size="12">przykład / od zadania do scalenia</text>
+  <text x="56" y="373" fill="#c5ffdd">› Dodaj test logowania</text>
+  <g>
+  <rect x="49" y="394" width="552" height="31" rx="5" class="row row0"/>
+  <text x="64" y="417" fill="#70f4b8" class="tick tick0">✓</text>
+  <text x="91" y="417" fill="#d1fae5">Plan z dowodami z aplikacji</text>
+ </g><g>
+  <rect x="49" y="434" width="552" height="31" rx="5" class="row row1"/>
+  <text x="64" y="457" fill="#70f4b8" class="tick tick1">✓</text>
+  <text x="91" y="457" fill="#d1fae5">Test i wyniki po przeglądzie</text>
+ </g><g>
+  <rect x="49" y="474" width="552" height="31" rx="5" class="row row2"/>
+  <text x="64" y="497" fill="#70f4b8" class="tick tick2">✓</text>
+  <text x="91" y="497" fill="#d1fae5">Werdykt przed scaleniem</text>
+ </g>
+  <path d="M59 508H591" stroke="#37654e" stroke-width="1.5"/><circle cx="59.0" cy="508" r="3.1" fill="#498d71"/><circle cx="236.33333333333334" cy="508" r="3.1" fill="#498d71"/><circle cx="413.6666666666667" cy="508" r="3.1" fill="#498d71"/><circle cx="591.0" cy="508" r="3.1" fill="#498d71"/>
+  <path class="trace" d="M0-6 5-3V3L0 6-5 3V-3Z" fill="#72ffbd"/>
+ </g>
+</g></svg>
